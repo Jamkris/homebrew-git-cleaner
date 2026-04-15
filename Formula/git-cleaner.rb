@@ -1,7 +1,7 @@
 class GitCleaner < Formula
   desc "CLI tool to automatically manage your GitHub followers and following lists"
   homepage "https://github.com/Jamkris/git-cleaner"
-  url "https://github.com/Jamkris/git-cleaner/archive/refs/tags/v1.0.0.tar.gz"
+  url "https://github.com/Jamkris/git-cleaner/archive/refs/tags/v1.0.1.tar.gz"
   sha256 "9bc8c9970741c2f6f1bf99bfaf2b502dc98b2dda7ff3e2f6abe4fa382432c67e"
   license "MIT"
 
